@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Dependencies
+node_modules/
+
+# React / Vite build output
+dist/
+
+# Downloaded speech models & archives (too big for Git)
+sherpa-onnx-*/
+!sherpa-onnx-whisper-base.en
+model/
+*.tar.bz2
+*.zip
+*.onnx
+
+# Local MP3 files (optional)
+music/
+*.mp3
+
+# Environment variables & logs
+.env
+*.log
+
+backend/sessions/*
+!backend/sessions/.gitkeep
+
+backend/debug/*
+!backend/debug/.gitkeep
+
+backend/cert/*
+!backend/cert/.gitkeep

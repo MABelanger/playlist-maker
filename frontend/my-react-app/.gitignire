@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# React / Vite build output
+dist/
+
+# Downloaded speech models & archives (too big for Git)
+sherpa-onnx-*/
+model/
+*.tar.bz2
+*.zip
+*.onnx
+
+# Local MP3 files (optional)
+music/
+*.mp3
+
+# Environment variables & logs
+.env
+*.log
+EOF
